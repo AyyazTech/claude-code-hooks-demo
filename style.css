@@ -1,0 +1,14 @@
+/* Small overrides on top of Tailwind CDN */
+
+body {
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", "Inter",
+    sans-serif;
+}
+
+#display {
+  letter-spacing: -0.02em;
+}
+
+button:active {
+  transform: scale(0.97);
+}
