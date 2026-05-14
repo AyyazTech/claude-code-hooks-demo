@@ -2,41 +2,16 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Focus Timer</title>
-    <script src="https://cdn.tailwindcss.com"></script>
     <link rel="stylesheet" href="style.css" />
   </head>
-  <body class="bg-zinc-950 text-zinc-100 min-h-screen flex items-center justify-center font-sans">
-    <main class="text-center space-y-6">
-      <h1 class="text-2xl font-medium tracking-tight text-zinc-300">Focus Timer</h1>
-
-      <div id="display" class="text-7xl font-mono font-light tabular-nums">
-        25:00
-      </div>
-
-      <div class="flex gap-3 justify-center">
-        <button
-          id="startBtn"
-          class="px-5 py-2 rounded-full bg-cyan-500 text-zinc-950 font-medium hover:bg-cyan-400 transition"
-        >
-          Start
-        </button>
-        <button
-          id="stopBtn"
-          class="px-5 py-2 rounded-full border border-zinc-700 text-zinc-300 hover:bg-zinc-800 transition"
-        >
-          Stop
-        </button>
-        <button
-          id="resetBtn"
-          class="px-5 py-2 rounded-full border border-zinc-700 text-zinc-300 hover:bg-zinc-800 transition"
-        >
-          Reset
-        </button>
-      </div>
-    </main>
-
+  <body class="dark-mode">
+    <div class="container">
+      <h1>Focus Timer</h1>
+      <div id="timer">25:00</div>
+      <button id="start">Start</button>
+      <button id="reset">Reset</button>
+    </div>
     <script src="script.js"></script>
   </body>
 </html>
